@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#151515">
+  <title>Travessia da Galinha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">JOGO DE ARCADE</p>
+        <h1>Travessia da Galinha</h1>
+      </div>
+      <p class="tip">Atravesse a rua sem ser atingida!</p>
+    </header>
+
+    <section class="game-panel" aria-label="Jogo da galinha">
+      <div class="canvas-wrap">
+        <canvas id="game" width="600" height="400" aria-label="Área do jogo"></canvas>
+      </div>
+      <div class="mobile-controls" aria-label="Controles direcionais">
+        <button type="button" data-key="ArrowUp" aria-label="Mover para cima">▲</button>
+        <div class="horizontal-controls">
+          <button type="button" data-key="ArrowLeft" aria-label="Mover para a esquerda">◀</button>
+          <button type="button" data-key="ArrowDown" aria-label="Mover para baixo">▼</button>
+          <button type="button" data-key="ArrowRight" aria-label="Mover para a direita">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="instructions">
+      <span><kbd>↑</kbd> <kbd>↓</kbd> ou <kbd>W</kbd> <kbd>S</kbd> para mover</span>
+      <span>Celular: use os botões direcionais</span>
+      <span>Reiniciar: <kbd>R</kbd></span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
